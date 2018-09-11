@@ -12,3 +12,7 @@ for i in range(10):
 for key, val in dict.items():
   print(key, ": ", val)
 ```
+
+Running python expression with hscript
+
+`pythonexprs( split_cmd );`
