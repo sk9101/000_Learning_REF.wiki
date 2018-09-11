@@ -1,0 +1,1 @@
+https://vfxbrain.wordpress.com/2016/03/15/python-in-houdini/
