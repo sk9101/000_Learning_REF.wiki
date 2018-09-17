@@ -3,6 +3,11 @@
 http://shadesoforange.de/websites/
 
 
+*Visualization in mathematics in Houdini**
+
+https://www3.math.tu-berlin.de/geometrie/Lehre/SS17/MathVis/
+
+
 **VEX Snippets**
 
 http://www.johnsvensson.se/vex-houdini/
