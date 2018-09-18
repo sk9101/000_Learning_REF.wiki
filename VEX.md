@@ -1,6 +1,6 @@
 Snippet to add noise
 
-```
+```c
 //initialize noise with params 
 vector freq = chv("frequency");
 vector offset = chv("offset");
