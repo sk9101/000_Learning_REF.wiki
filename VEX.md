@@ -13,7 +13,7 @@ float theNoise = (onoise(@P*freq - offset, turb, rough, att) * amp) + chf("overa
 ```
 
 
-Calculate the inverse 4x4 transformation matrix - (strip down the live geo to 1 face which you wanna align to the orthonormal frame)
+Calculate the inverse 4x4 transformation matrix - (strip down the live geo to 1 face which you wanna move and align to the [X, Y, Z] origin)
 
 ```c
 int pt_left = chi("pt_0");
