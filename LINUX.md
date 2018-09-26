@@ -41,3 +41,4 @@ Random
 - copy - cp
 - remove - rm
 - move - mv
+- find - find . -type f -name "*.h"
