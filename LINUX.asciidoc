@@ -8,6 +8,17 @@ See if package is already installed
 `apt-cache policy gimp`
 
 
-Install an downloaded package
+Install downloaded package
 
 `sudo dpkg -i /pathToFile.deb`
+
+
+Change ownership of a file
+
+`sudo chown root:newUser theFile.txt`
+
+Change permissions of a file
+
+`sudo chmod 664 theFile.txt`
+
+
