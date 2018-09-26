@@ -28,4 +28,13 @@ Change permissions of a file
 
 
 Create files
+
 `touch file1.txt main.rat`
+
+
+
+Random
+
+- copy - cp
+- remove - rm
+- move - mv
