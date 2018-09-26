@@ -1,21 +1,18 @@
-### Search for a package > 
-***
-
+Search for a package 
 
 `apt-cache search gimp*`
-
-
-
+***
 See if package is already installed
 
 `apt-cache policy gimp`
 
-
-
+***
 Install downloaded package
 
 `sudo dpkg -i /pathToFile.deb`
 
+
+***
 
 
 Change ownership of a file
@@ -28,11 +25,15 @@ Change permissions of a file
 
 `sudo chmod 664 theFile.txt`
 
+***
+
 
 Create files
 
 `touch file1.txt main.rat`
 
+
+***
 
 
 Random
