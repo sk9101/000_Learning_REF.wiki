@@ -42,3 +42,4 @@ Random
 - remove - rm
 - move - mv
 - find - find . -type f -name "*.h" -perm 664 -size -1M
+- find a string in a file - grep -i -n "searchString" fileToSearchIn.txt
