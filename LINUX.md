@@ -1,4 +1,4 @@
-# Search for a package 
+### Search for a package 
 
 `apt-cache search gimp*`
 
