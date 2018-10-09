@@ -1,6 +1,7 @@
 **List of links with houdini tips and tricks**
 
-http://shadesoforange.de/websites/ /n
+http://shadesoforange.de/websites/
+
 https://opinputpath.blogspot.com/
 
 **Visualization in mathematics in Houdini**
