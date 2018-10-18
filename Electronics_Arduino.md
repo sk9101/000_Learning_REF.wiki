@@ -16,5 +16,6 @@ void loop() {
         digitalWrite(3, LOW);
     }
     analogRead(A0); //Read analog signal from pin A0
+    analogWrite(2, 255); //Write value 255 through pin 2 as PWM 
 }
 ```
