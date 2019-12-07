@@ -9,8 +9,21 @@ getline(cin, name);
 //vectors are like a array which don't need a size declaration
 vector<string> names(5, "NoName");
 names.push_back("ANAME");
-
 int size = names.size(); //gonna be 6
+names.pop_back(); //removes last item
 
 
+//lists
+list<string> items;
+items.push_back("item1");
+items.push_back("item2");
+
+//have to call an iterator to go through list
+
+list<string>::iterator it;
+for (it = items.begin(); it != items.end(); i++) 
+{
+    cout << *it << endl;
+
+}
 ```
