@@ -1,10 +1,11 @@
 To get a string:
 
-`string name;`
+```
+string name;
 
-`//vectors are like a array which don't need a size declaration`
+//vectors are like a array which don't need a size declaration
+vector names;
 
-`vector names;`
 
-
-`getline(cin, name);`
+getline(cin, name);
+```
