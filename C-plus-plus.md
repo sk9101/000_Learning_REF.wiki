@@ -4,8 +4,10 @@ To get a string:
 //getting input from user
 string name;
 getline(cin, name);
+```
+Vectors and lists
 
-
+```
 //vectors are like a array which don't need a size declaration
 vector<string> names(5, "NoName");
 names.push_back("ANAME");
@@ -17,6 +19,8 @@ names.pop_back(); //removes last item
 list<string> items;
 items.push_back("item1");
 items.push_back("item2");
+items.push_back("item3");
+items.push_back("item4");
 
 //have to call an iterator to go through list
 
@@ -26,4 +30,6 @@ for (it = items.begin(); it != items.end(); i++)
     cout << *it << endl;
 
 }
+
+items.remove("item2");
 ```
