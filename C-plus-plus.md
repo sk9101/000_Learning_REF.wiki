@@ -74,4 +74,6 @@ New keyword
 int *ptr = nullptr;
 ptr = new int[10000];  //pointer which points outside the current stack, to the heap (outside the main fn)
 
+delete[] ptr; //removes link to the memory, otherwise may lead to memory leaks
+ptr = nullptr;
 ```
