@@ -52,3 +52,10 @@ if (outputFile.fail())
 outputFile << "HELL WORLD\n";
 outputFile.close();
 ```
+String things
+
+```
+#include <cstdio>
+string _name = "A Name";
+printf("%s", _name.c_str());
+```
