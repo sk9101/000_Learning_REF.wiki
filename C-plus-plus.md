@@ -68,5 +68,10 @@ sizeof(num); // should return 4 cos int is 4 bytes
 const int BUFFER_SIZE = 100;
 char myBuffer[BUFFER_SIZE];
 memset(myBuffer, 'A', sizeof(char) * BUFFER_SIZE); //init buffer to all A 
+```
+New keyword
+```
+int *ptr = nullptr;
+ptr = new int[10000];  //pointer which points outside the current stack, to the heap (outside the main fn)
 
-
+```
