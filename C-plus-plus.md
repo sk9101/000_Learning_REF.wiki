@@ -33,3 +33,22 @@ for (it = items.begin(); it != items.end(); i++)
 
 items.remove("item2");
 ```
+
+File input/output
+
+```
+#include <fstream>
+#include <cstdlib>
+
+ofstream outputFile;
+ifstream inputFile;
+
+outputFile.open("myFile.txt");
+if (outputFile.fail()) 
+{
+    perror("myFile.txt");
+    return 1;
+}
+outputFile << "HELL WORLD\n";
+outputFile.close();
+```
