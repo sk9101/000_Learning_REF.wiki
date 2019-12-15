@@ -77,3 +77,23 @@ ptr = new int[10000];  //pointer which points outside the current stack, to the 
 delete[] ptr; //removes link to the memory, otherwise may lead to memory leaks
 ptr = nullptr;
 ```
+
+Random numbers
+
+```
+#include <cstdlib>
+#include <ctime>
+
+///rest of code
+int randNum {};
+
+srand(time(nullptr));
+
+randNum = rand();
+```
+Passing a default value to a function
+```
+double calcTotal(double baseCost, double taxRate = 0.15)
+{
+   //uses 0.15 as the default if a parameter is not passed into it
+}
