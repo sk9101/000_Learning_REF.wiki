@@ -93,7 +93,6 @@ randNum = rand();
 ```
 Passing a default value to a function
 ```
-double calcTotal(double baseCost, double taxRate = 0.15)
-{
-   //uses 0.15 as the default if a parameter is not passed into it
-}
+double calcTotal(double baseCost, double taxRate = 0.15); //only needs to be in the function prototype/header. uses 0.15 as the default if a parameter is not passed into it
+
+```
