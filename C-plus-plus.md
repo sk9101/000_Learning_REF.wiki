@@ -146,3 +146,20 @@ void printVector(const std::vector<int> vec)
 }
 
 ```
+Use string stream
+
+```
+#include <sstream>
+//other code
+std::vector<std::string> vectorWords;
+std::string singleWord;
+char whiteSpace = ' ';
+
+std::stringstream ss(newString);
+
+while (std::getline(ss, singleWord, whiteSpace))
+{
+    vectorWords.push_back(singleWord); //or you can print, to see it works.
+}
+
+```
