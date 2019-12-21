@@ -1,7 +1,7 @@
 To get a string:
 
 ```
-//getting input from user
+//getting input line from user, with spaces
 string name;
 getline(cin, name);
 ```
@@ -23,12 +23,10 @@ items.push_back("item3");
 items.push_back("item4");
 
 //have to call an iterator to go through list
-
 list<string>::iterator it;
 for (it = items.begin(); it != items.end(); i++) 
 {
     cout << *it << endl;
-
 }
 
 items.remove("item2");
@@ -63,7 +61,7 @@ Size of
 
 ```
 int num;
-sizeof(num); // should return 4 cos int is 4 bytes
+sizeof(num); // should return 4 cos int is 4 bytes in this particular machine/compiler
 
 const int BUFFER_SIZE = 100;
 char myBuffer[BUFFER_SIZE];
@@ -94,5 +92,57 @@ randNum = rand();
 Passing a default value to a function
 ```
 double calcTotal(double baseCost, double taxRate = 0.15); //only needs to be in the function prototype/header. uses 0.15 as the default if a parameter is not passed into it
+
+```
+STL algo's and stuff
+
+```
+int main()
+{
+	std::vector <int> ints(10, 0);
+	std::iota(ints.begin(), ints.end(), 5); //populate vector
+	printVector(ints);
+	std::cout << "Enter number to find: ";
+	int findNum;
+	std::cin >> findNum;
+	findNumber(ints, findNum);
+	
+	//copying vectors
+	std::vector <int> copiedVector;	
+	std::copy(ints.begin(), ints.end(), std::back_inserter(copiedVector));
+	printVector(copiedVector);
+
+	//accumulate all values of vector
+	int sum = std::accumulate(ints.begin(), ints.end(), 0);
+	std::cout << "\nSum is: " << sum;
+	
+}
+
+void findNumber(const std::vector<int> vec, int num)
+{
+	const auto result = std::find(vec.begin(), vec.end(), num);
+
+	if (result != vec.end())
+	{
+		std::cout << "The result " << *result << " was found, at this position: "
+			<< std::distance(vec.begin(), result) << "\n";
+	}
+	else
+	{
+		std::cout << "The result wasn't found..";
+	}
+}
+
+
+void printVector(const std::vector<int> vec)
+{
+	std::cout << "\n\n";
+	int length = vec.size();
+	for (auto i = 0; i < length; i++)
+	{
+		std::cout << vec.at(i) << " ";
+	}
+	std::cout << "\n\n";
+}
 
 ```
