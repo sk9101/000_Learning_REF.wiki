@@ -16,3 +16,12 @@ for key, val in dict.items():
 Running python expression with hscript
 
 `pythonexprs( split_cmd );`
+
+Random python things
+```python
+
+#covert an int into a string
+num = 13
+address = str(13) + " Boulevard"
+
+```
