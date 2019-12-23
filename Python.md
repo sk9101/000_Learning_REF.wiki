@@ -24,4 +24,9 @@ Random python things
 num = 13
 address = str(13) + " Boulevard"
 
+#format method - kinda like printf in C++ 
+print("The kid has {} ice creams".format(12))
+
+new_string = "This is a string"
+new_string.split()
 ```
