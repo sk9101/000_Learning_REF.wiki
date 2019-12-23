@@ -1,13 +1,13 @@
 To get a string:
 
-```
+```cpp
 //getting input line from user, with spaces
 string name;
 getline(cin, name);
 ```
 Vectors and lists
 
-```
+```cpp
 //vectors are like a array which don't need a size declaration
 vector<string> names(5, "NoName");
 names.push_back("ANAME");
@@ -34,7 +34,7 @@ items.remove("item2");
 
 File input/output
 
-```
+```cpp
 #include <fstream>
 #include <cstdlib>
 
@@ -52,14 +52,14 @@ outputFile.close();
 ```
 String things
 
-```
+```cpp
 #include <cstdio>
 string _name = "A Name";
 printf("%s", _name.c_str());
 ```
 Size of
 
-```
+```cpp
 int num;
 sizeof(num); // should return 4 cos int is 4 bytes in this particular machine/compiler
 
@@ -68,7 +68,7 @@ char myBuffer[BUFFER_SIZE];
 memset(myBuffer, 'A', sizeof(char) * BUFFER_SIZE); //init buffer to all A 
 ```
 New keyword
-```
+```cpp
 int *ptr = nullptr;
 ptr = new int[10000];  //pointer which points outside the current stack, to the heap (outside the main fn)
 
@@ -78,7 +78,7 @@ ptr = nullptr;
 
 Random numbers
 
-```
+```cpp
 #include <cstdlib>
 #include <ctime>
 
@@ -90,13 +90,13 @@ srand(time(nullptr));
 randNum = rand();
 ```
 Passing a default value to a function
-```
+```cpp
 double calcTotal(double baseCost, double taxRate = 0.15); //only needs to be in the function prototype/header. uses 0.15 as the default if a parameter is not passed into it
 
 ```
 STL algo's and stuff
 
-```
+```cpp
 int main()
 {
 	std::vector <int> ints(10, 0);
@@ -148,7 +148,7 @@ void printVector(const std::vector<int> vec)
 ```
 Use string stream
 
-```
+```cpp
 #include <sstream>
 //other code
 std::vector<std::string> vectorWords;
