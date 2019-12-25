@@ -163,3 +163,14 @@ while (std::getline(ss, singleWord, whiteSpace))
 }
 
 ```
+Shortening a type to a shorthand, using typedef
+
+```cpp
+// say we have a struct called vec3D which is a template class
+// instead of:
+
+vec3D<float> a_wordy_vector =  {0.0f, 1.0f, 0.0f};
+
+typedef vec3D<float> vec;
+vec a_vector = {0.0f, 1.0f, 0.0f}; 
+```
