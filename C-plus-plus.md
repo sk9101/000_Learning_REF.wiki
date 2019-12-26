@@ -197,6 +197,11 @@ ComplexNumber& operator+=(const ComplexNumber &rhs)
     this->complexPart += rhs.complexPart;
     return *this;
 }
+const ComplexNumber operator+(const ComplexNumber &rhs) const
+{
+    ComplexNumber result(this->realPart + rhs.realPart, this->complexPart + rhs.complexPart);
+    return result;
+}
 //usage:
 ComplexNumber c1(1, 2);
 ComplexNumber c2(2, 3);
