@@ -1,3 +1,17 @@
+Constructor init with list
+```cpp
+class Point2D
+{
+private:
+    int _x;
+    int _y;
+public:
+    Point2D() : _x(0), _y(0)
+    { }
+    //other methods
+};
+```
+
 To get a string:
 
 ```cpp
