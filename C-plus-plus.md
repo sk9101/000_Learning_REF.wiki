@@ -1,4 +1,4 @@
-Constructor init with list
+Constructor init with list - more efficient as it eliminates an extra copy
 ```cpp
 class Point2D
 {
@@ -187,4 +187,20 @@ vec3D<float> a_wordy_vector =  {0.0f, 1.0f, 0.0f};
 
 typedef vec3D<float> vec;
 vec a_vector = {0.0f, 1.0f, 0.0f}; 
+```
+Operator overloading
+```cpp
+//inside class def
+ComplexNumber& operator+=(const ComplexNumber &rhs)
+{
+    this->realPart += rhs.realPart;
+    this->complexPart += rhs.complexPart;
+    return *this;
+}
+//usage:
+ComplexNumber c1(1, 2);
+ComplexNumber c2(2, 3);
+
+c1 += c2;
+
 ```
