@@ -209,3 +209,11 @@ ComplexNumber c2(2, 3);
 c1 += c2;
 
 ```
+Creating a template class
+```cpp
+template <typename T>
+T max(T a, T b)
+{
+    return (a > b) ? a : b;
+}
+```
